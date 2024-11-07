@@ -66,8 +66,8 @@ Allez ensuite jusqu'à la fin de l'installation (normalement "suivant" puis "ter
 <h2>Vérifier le fonctionnement</h2>
 Lancez WampServer (avec le raccourci sur le bureau ou en passant par le menu Windows).<br>
 Le lancement met un peu de temps. Attendez de voir la fenêtre "prêt" (qui disparait au bout de quelques instants) ou surtout, l'icône de WampServer, sous forme d'un "W" vert, en bas à droite : il faut peut-être cliquer sur la petite flèche pour le voir, suivant le nombre d'icônes déjà présents.<br>
-Il faut que l'icône soit verte. S'il est orange ou rouge, c'est qu'il y a conflit avec d'autres logiciels. Vous utilisez peut-être un logiciel qui utilise le port 80. Dans ce cas il faut le désactiver. D'une manière ou d'une autre, il faut que l'icône de WampServer soit verte.<br>
-Cliquez sur l'icône : un menu s'ouvre. Cliquez tout en haut sur "localhost". La page de WampServer s'ouvre.<br>
+Il faut que l'icône soit vert. S'il est orange ou rouge, c'est qu'il y a conflit avec d'autres logiciels. Vous utilisez peut-être un logiciel qui utilise le port 80. Testez le port 80 (clic droit sur l'icône de WampServer > outils > tester port 80). Vous saurez s'il est occupé par une autre application. C'est par exemple classiquement le cas avec IIS ou Skype. Il faut alors désactiver l'application concernée (si c'est IIS, il faut arrêter le service).<br>
+Une fois que l'icône est vertk cliquez dessus : un menu s'ouvre. Cliquez tout en haut sur "localhost". La page de WampServer s'ouvre.<br>
 Cliquez à nouveau sur l'icône et cette fois, sélectionnez "PhpMyAdmin" et, dans le sous-menu, à nouveau "PhpMyAdmin". La page correspondante s'ouvre avec normalement, par défaut l'utilisateur "root", le mot de passe vide et le choix du serveur "MySQL". Cliquez sur "Connexion". Vous êtes redirigé vers la page de PhpMyAdmin qui permet de gérer les bases de données.<br>
 Si tous les affichages se sont faits correctement, alors tout fonctionne.
 
