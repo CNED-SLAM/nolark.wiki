@@ -100,4 +100,6 @@ Une fois le fichier récupéré, lancez-le, suivez les étapes d'installation en
 
 <h2>Configurez NetBeans</h2>
 Lancez NetBeans en mode admin (à chaque fois, pensez à ouvrir le logiciel en mode admin). Si une "Start Page" apparait, regardez si vous pouvez décocher "Show On Startup" puis fermez l'onglet "Start Page". Normalement elle n'apparaîtra plus.<br>
-Ensuite, allez dans "Tools > Options > PHP". Normalement, l'installation du plugin correspondant (PHP) va se lancer automatiquement. Si rien ne se passe et que vous avez directement cette fenêtre avec le bon paramétrage de PHP (vérifiez le numéro de version qui doit correspondre à la version sélectionnée dans wamp), alors c'est que tout est correct.
+Ensuite, allez dans "Tools > Options > PHP". Normalement, l'installation du plugin correspondant (PHP) va se lancer automatiquement.<br>
+Si rien ne se passe et que vous avez directement une fenêtre avec le bon paramétrage de PHP (au niveau du chemin vers le fichier 'php.exe', vérifiez le numéro de version qui doit correspondre à la version sélectionnée dans wamp), alors c'est que tout est correct.<br>
+Cliquez sur "OK" pour fermer la fenêtre.
